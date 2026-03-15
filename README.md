@@ -1,26 +1,53 @@
-# 👋 Hi, I'm Andrea Occidental 
-### Lead Strategic Growth Consultant | Data Analyst | [cite_start]Virtual Assistant [cite: 1, 2, 48]
+# Hi there, I'm Andy! 👋 
 
-[cite_start]I leverage 4+ years of experience in data-driven prospecting, OSINT research, and high-conversion outreach to build qualified sales pipelines for global companies. [cite: 6]
 
----
-
-### 🚀 Professional Highlights
-* [cite_start]**Growth Operations:** Spearheading lead generation and executing tailored outreach campaigns for high-value business opportunities at Atomic Growth. [cite: 48, 49, 50]
-* [cite_start]**OSINT & Data Analysis:** Specialized in professional background investigations and tracing connections using tools like TinEye, PimEyes, and TruthFinder. [cite: 71, 73, 76]
-* [cite_start]**Recruitment:** Managed international recruitment operations and sourced candidates via LinkedIn Recruiter for IT, Healthcare, and Energy sectors. [cite: 60, 61, 63]
+I’m a dedicated professional focused on making businesses run smoother and look better. With a background in **lead generation** and **data analysis**, I specialize in streamlining processes in fast-paced environments. When I’m not diving into spreadsheets, I’m crafting visual identities in **Canva**.
 
 ---
 
-### 🛠 Tech Stack & Tools
-* [cite_start]**CRMs:** Salesforce, HubSpot, Trello [cite: 33, 41, 65]
-* [cite_start]**Lead Gen:** Apollo.io, ZoomInfo, LinkedIn Sales Navigator, Dripify, Hunter.io [cite: 25, 42, 44, 45, 70]
-* [cite_start]**Design:** Canva (Basic Design & Web Design training) [cite: 14, 18, 32]
-* [cite_start]**Research:** TinEye, PimEyes, TruthFinder, ZoomInfo [cite: 38, 39, 40, 76]
+## 🛠️ What I Do
+
+| **Role** | **Expertise** |
+| :--- | :--- |
+| 🎧 **Customer Service** | Resolving concerns efficiently and delivering positive client experiences. |
+| 📅 **Admin / Virtual Asst.** | Managing schedules, communications, and daily operations with precision. |
+| 🎯 **Lead Generation** | Identifying, qualifying, and nurturing high-quality prospects to drive growth. |
+| 🎨 **Visual Branding** | Professional logo design and creative web aesthetics. |
 
 ---
 
-### 📫 Connect with Me
-* [cite_start]**Email:** [oandrea@proton.me](mailto:oandrea@proton.me) [cite: 3]
-* [cite_start]**Portfolio:** [andrea-works.my.canva.site](https://andrea-works.my.canva.site) [cite: 4]
-* [cite_start]**Location:** Santa Cruz, Laguna, PH [cite: 10]
+## 🌱 The Sprout Method: My Process
+
+My approach to every project follows a growth-oriented workflow:
+
+* **Seedling Stage:** Client discovery and building a foundation of trust.
+* **Root Stage:** Deep-diving into tools and honing project-specific skills.
+* **Sprout Stage:** Turning ideas into action with seamless adaptability.
+* **Blossom Stage:** Continuous optimization to stay ahead of the curve.
+* **Harvest Stage:** Delivering high-impact results and lasting professional bonds.
+
+---
+
+## 📜 Certifications & Training
+
+* **Sales:** *The Science of Selling* & *Sales Fundamentals*
+* **Growth:** *Connecting Thought Leadership to Sales & Lead Generation*
+* **Technical:** *Email & Information Security Training* (Salary.com)
+* **Design:** *Creative Web Design* (MTDI)
+
+---
+
+## 📂 Featured Projects
+* **Leads Finder** 
+* **Logo Editing**
+
+---
+
+## 📬 Let's Connect!
+
+* **Email:** [oandrea@proton.me](mailto:oandrea@proton.me)
+* **Phone:** +63 960 859 5615
+* **LinkedIn:** [(https://www.linkedin.com/in/amcoccidental/)]
+
+---
+*“Cultivating success, one project at a time.”*
